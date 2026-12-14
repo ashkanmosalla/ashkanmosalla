@@ -14,7 +14,7 @@ production LLM applications, agentic AI platforms, scalable backend services, an
 
 ### 🚀 What I'm Doing Now
 
-- 🤖 **AI Engineer at Ramak Dairy Group** - Architecting and building agentic AI systems
+- 🤖 **AI Engineer at [Ramak Dairy Group](https://ramakdairy.com/en/)** - Architecting and building agentic AI systems
   that automate production planning and scheduling (APS) in manufacturing, combining advanced LLM
   frameworks, scalable backend services, and autonomous multi-agent coordination.
 
